@@ -1,0 +1,205 @@
+/* GLOBAL STYLES */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+
+/* HEADER / NAVBAR */
+
+.navbar {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: white;
+
+    padding: 15px 30px;
+
+    border: 2px solid #eeeeee;
+    border-radius: 20px;
+
+    box-shadow: 0 3px 5px rgba(0,0,0,0.05);
+
+    gap: 20px;
+}
+
+
+/* LOGO */
+
+.logo span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #35d653;
+
+    white-space: nowrap;
+}
+
+
+/* NAVIGATION LINKS*/
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #35d653;
+}
+
+
+/* SIGN UP BUTTON*/
+
+.signup-btn {
+    background-color: white;
+    color: #35d653;
+
+    border: 2px solid #E5E5E5;
+    border-radius: 20px;
+
+    padding: 14px 22px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    box-shadow: 0 3px 2px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background-color: #35d653;
+    color: white;
+    border-color: #35d653;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .logo span {
+        font-size: 21px;
+    }
+
+    .signup-btn {
+        padding: 11px 16px;
+        font-size: 14px;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 18px;
+        border-radius: 15px;
+    }
+
+    .logo span {
+        font-size: 20px;
+    }
+
+    .signup-btn {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        gap: 15px;
+        padding-top: 10px;
+
+        border-top: 1px solid #eeeeee;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media screen and (max-width: 360px) {
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .logo span {
+        font-size: 18px;
+    }
+
+    .signup-btn {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
